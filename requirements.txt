@@ -1,0 +1,18 @@
+# Google API dependencies
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.111.0
+
+# Database dependencies
+mysql-connector-python==8.2.0
+
+# HTTP and utility dependencies
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Date and time utilities
+python-dateutil==2.8.2
+
+# Optional: Progress bar for downloads
+tqdm==4.66.1

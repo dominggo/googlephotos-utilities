@@ -1,0 +1,15 @@
+{
+  "mysql": {
+    "host": "localhost",
+    "port": 3306,
+    "database": "googlephotos_tracker",
+    "user": "your_mysql_user",
+    "password": "your_mysql_password"
+  },
+  "download_path": "./downloads",
+  "google_api": {
+    "scopes": [
+      "https://www.googleapis.com/auth/photoslibrary.readonly"
+    ]
+  }
+}
